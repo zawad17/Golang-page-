@@ -1,0 +1,20 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 2em;
+    background: #f9f9f9;
+}
+nav a {
+    margin-right: 1em;
+    text-decoration: none;
+    color: #405d9b;
+}
+h1 {
+    color: #405d9b;
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+li {
+    margin: 0.5em 0;
+}
